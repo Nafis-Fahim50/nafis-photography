@@ -1,0 +1,1129 @@
+<!doctype html>
+<html lang="bn"><head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=a1f787dc-c0a7-40b2-b1de-5a9c0b0f0126
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>নাফিস ফাহিম Photography</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239a4f24'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23f7f3ec' stroke-width='6'/%3E%3C/svg%3E">
+<meta name="description" content="Little moments, as I see them: tea, flowers, nature, birds and city frames.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="নাফিস ফাহিম Photography">
+<meta property="og:description" content="Little moments, as I see them: tea, flowers, nature, birds and city frames.">
+<!-- Host korar por YOUR-SITE bodle din -->
+<meta property="og:image" content="https://YOUR-SITE/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="A photography portfolio for Nafis Fahim with a filterable gallery of tea, flower, nature and city photo frames. Soft paper-like look with light and dark modes.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ec;--fg:#232019;--mute:#6d665a;--accent:#9a4f24;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--fg:#eee8dc;--mute:#a8a091;--accent:#e0955f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121212;--fg:#eee8dc;--mute:#a8a091;--accent:#e0955f;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Noto Serif Bengali',Georgia,serif;line-height:1.7}
+main{max-width:960px;margin:auto;padding:24px 18px}
+header{text-align:center;padding:48px 0 24px}
+h1{font-size:clamp(1.9rem,7vw,3.2rem);margin:0;line-height:1.3}
+h2{color:var(--accent);margin-top:48px}
+p{color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+button{font:inherit;background:none;color:var(--fg);border:1px solid var(--accent);border-radius:99px;padding:4px 16px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px;margin-top:24px}
+figure{margin:0;aspect-ratio:4/5;border-radius:8px;display:flex;align-items:flex-end;padding:12px;color:#fff;text-shadow:0 1px 4px #000}
+figure[hidden]{display:none}
+.tea{background:linear-gradient(160deg,#c89a6b,#5b3620)}
+.flower{background:linear-gradient(160deg,#d98aa6,#6e2f55)}
+.nature{background:linear-gradient(160deg,#8fb08a,#234a3a)}
+.bird{background:linear-gradient(160deg,#7fb6c9,#27505e)}
+.city{background:linear-gradient(160deg,#8aa4c0,#2b3550)}
+figure.tea,figure.photo{display:block;aspect-ratio:auto;padding:0;background:none;color:var(--mute);text-shadow:none}
+figure.tea[hidden],figure.photo[hidden]{display:none}
+img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+@media (max-width:600px){main{padding-left:6px;padding-right:6px}.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}figure.photo,figure.tea{min-width:0;margin:0}.grid img{aspect-ratio:1/1;border-radius:4px}.grid figcaption{display:none}}
+.theme{position:fixed;z-index:5;top:calc(12px + env(safe-area-inset-top,0px));right:12px;width:40px;height:40px;padding:0;background:var(--bg);font-size:1.15rem;line-height:1}
+figure[role="button"]{cursor:zoom-in;position:relative}
+figure[role="button"]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+figcaption .loc{display:block;font-size:.8em;opacity:.85}
+@media (hover:hover) and (min-width:601px){
+.grid figure[role="button"]{overflow:hidden;border-radius:8px}
+.grid img{transition:transform .35s}
+.grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:32px 12px 10px;color:#fff;text-shadow:0 1px 3px #000;background:linear-gradient(transparent,rgba(0,0,0,.75));opacity:0;transition:opacity .25s;pointer-events:none}
+.grid figure:hover figcaption,.grid figure:focus-visible figcaption{opacity:1}
+.grid figure:hover img{transform:scale(1.04)}
+}
+dialog{width:100%;height:100%;max-width:100%;max-height:100%;margin:0;padding:0;border:0;background:rgba(10,9,7,.95);color:#f2ede3}
+dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center}
+dialog::backdrop{background:#000}
+dialog img{width:auto;height:auto;max-width:calc(100% - 24px);max-height:76%;aspect-ratio:auto;object-fit:contain;border-radius:4px}
+dialog .cap{margin:12px 56px 0;text-align:center;color:#f2ede3}
+dialog .cap small{display:block;color:#bdb5a6}
+dialog button{position:absolute;width:44px;height:44px;padding:0;color:#f2ede3;border-color:#8a8274;background:rgba(0,0,0,.45);font-size:1.5rem;line-height:1}
+.close{top:calc(12px + env(safe-area-inset-top,0px));right:12px}
+.prev{left:8px;top:calc(50% - 22px)}
+.next{right:8px;top:calc(50% - 22px)}
+footer{margin-top:56px;border-top:1px solid color-mix(in srgb,var(--accent) 35%,transparent);padding:28px 18px;text-align:center;color:var(--mute);font-size:.95rem}
+footer ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;list-style:none;margin:0 0 10px;padding:0}
+footer a{color:var(--accent);text-decoration:none}
+footer .ic{width:1.1em;height:1.1em;margin-right:6px;vertical-align:-.18em}
+footer a:hover{text-decoration:underline}
+footer p{margin:0;font-size:.85rem}
+.grid{grid-auto-rows:1px;row-gap:0;align-items:start}
+.grid figure{margin-bottom:12px}
+.grid img{height:auto;aspect-ratio:auto}
+@media (max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6px}.grid figure{margin-bottom:6px}.grid img{aspect-ratio:auto}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.grid figure.rise{animation:rise .45s ease both}
+@media (prefers-reduced-motion:reduce){.grid figure.rise{animation:none}.grid img{transition:none}}
+dialog:not(.about) img{max-height:62%}
+dialog .story{display:block;margin-top:8px;font-style:italic;color:#e8d9bd;font-size:1rem}
+.about-btn{position:fixed;z-index:5;top:calc(12px + env(safe-area-inset-top,0px));right:60px;height:40px;background:var(--bg);font-size:.9rem}
+.music{position:fixed;z-index:5;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));width:44px;height:44px;padding:0;background:var(--bg);font-size:1.1rem}
+dialog.about{width:min(360px,calc(100% - 32px));height:fit-content;margin:auto;padding:28px 24px;box-sizing:border-box;background:var(--bg);color:var(--fg);border:1px solid var(--accent);border-radius:16px;text-align:center}
+dialog.about h2{margin:0 0 8px}
+dialog.about dl{margin:16px 0 0;font-size:.9rem}
+dialog.about dt{color:var(--accent);margin-top:10px}
+dialog.about dd{margin:0}
+dialog.about .apps{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin-top:4px}
+dialog.about .apps span{display:inline-flex;align-items:center;gap:6px}
+dialog.about .apps img{width:20px;height:20px;border-radius:5px}
+dialog.about .apps img.cam{width:22px;height:auto;border-radius:0}
+dialog.about button{position:absolute;top:8px;right:8px;width:36px;height:36px;color:var(--fg);border-color:var(--accent);background:none}
+footer{padding-bottom:80px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px;font-size:.9rem}
+.grid .note{display:none;margin:4px 2px 0;font-size:.85rem;line-height:1.5;font-style:italic;color:var(--mute);text-shadow:none}
+.grid.stories .note{display:block}
+dialog .fav{left:12px;top:calc(12px + env(safe-area-inset-top,0px))}
+.grid figure[hidden]{display:none}
+#more{display:block;margin:24px auto 0;padding:8px 32px}
+#more[hidden]{display:none}
+.owner{background:none;border:0;color:var(--mute);font-size:.8rem;text-decoration:underline;margin-top:10px}
+dialog.panel{background:var(--bg);color:var(--fg);overflow:auto}
+dialog.panel[open]{display:block}
+dialog.panel .box{max-width:420px;margin:auto;padding:64px 20px 40px}
+dialog.panel h2{margin:0 0 16px;text-align:center}
+dialog.panel label{display:block;margin-top:14px;font-size:.9rem;color:var(--mute)}
+dialog.panel input,dialog.panel select{display:block;box-sizing:border-box;width:100%;margin-top:4px;padding:10px 12px;font:inherit;font-size:1rem;background:var(--bg);color:var(--fg);border:1px solid var(--accent);border-radius:8px}
+dialog.panel button{position:static;width:auto;height:auto;padding:8px 20px;font-size:1rem;line-height:1.5;color:var(--fg);background:none;border-color:var(--accent)}
+dialog.panel button.main{display:block;width:100%;margin-top:18px;background:var(--accent);color:var(--bg)}
+dialog.panel .x{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:12px}
+dialog.panel .msg{min-height:1.7em;margin:12px 0;text-align:center;color:var(--accent)}
+dialog.panel img{width:100%;max-width:100%;max-height:260px;object-fit:contain;margin-top:12px}
+dialog.panel img[hidden],dialog.panel [hidden]{display:none}
+dialog.panel ul{list-style:none;padding:0}
+dialog.panel li{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:.9rem}
+dialog.panel .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:24px}
+dialog.panel .thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;align-items:start}
+dialog.panel .thumbs button{position:relative;padding:0;border:3px solid transparent;border-radius:8px;width:100%;line-height:0}
+dialog.panel .thumbs img{margin:0;width:100%;height:auto;aspect-ratio:1/1;max-height:none;object-fit:cover;border-radius:5px}
+dialog.panel .thumbs button[data-n]{border-color:var(--accent)}
+dialog.panel .thumbs button[data-n]::after{content:attr(data-n);position:absolute;top:4px;left:4px;min-width:26px;line-height:26px;border-radius:99px;background:var(--accent);color:var(--bg);font-size:.9rem}
+dialog.panel .bar{position:sticky;bottom:0;background:var(--bg);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:99;margin:0;padding:10px 20px;border-radius:99px;background:var(--accent);color:var(--bg);box-shadow:0 4px 16px rgba(0,0,0,.3);width:max-content;max-width:90vw}
+.grid figure:not(.ready){display:none}
+#loading{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:98;margin:0;padding:8px 20px;border-radius:99px;background:var(--accent);color:var(--bg);box-shadow:0 4px 16px rgba(0,0,0,.3);width:max-content;max-width:90vw;font-size:.95rem}
+#loading[hidden]{display:none}
+</style>
+<style>
+#welcome{position:fixed;left:50%;top:calc(64px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:100;width:max-content;max-width:90vw;box-sizing:border-box;padding:12px 24px;border-radius:99px;background:var(--accent);color:var(--bg);box-shadow:0 4px 16px rgba(0,0,0,.3);font-size:1.05rem;text-align:center;pointer-events:none;animation:welcome-out .5s 2.5s forwards}
+@keyframes welcome-out{to{opacity:0;visibility:hidden}}
+</style>
+</head>
+<body>
+<div id="welcome">Welcome to Nafis World</div>
+<button class="theme" type="button"></button>
+<button class="about-btn" type="button">About</button>
+<button class="music" type="button" aria-pressed="false" aria-label="Play music" title="Play music">♪</button>
+<main lang="en">
+<header>
+<h1>Nafis Fahim</h1>
+<p>A personal archive of tea, bloom, and dusk</p>
+</header>
+<nav aria-label="Gallery filter">
+<button data-f="all" aria-pressed="true">Archive</button>
+<button data-f="tea" aria-pressed="false">Brew</button>
+<button data-f="flower" aria-pressed="false">Blooms</button>
+<button data-f="nature" aria-pressed="false">Nature</button>
+<button data-f="city" aria-pressed="false">Streets</button>
+<button data-f="bird" aria-pressed="false">Wings</button>
+<button data-f="river" aria-pressed="false">River</button>
+<button data-f="night" aria-pressed="false">Nights</button>
+</nav>
+<div class="tools">
+<button type="button" id="notes" aria-pressed="false">Stories</button>
+<button type="button" id="favsort" aria-pressed="false">Favorites first</button>
+<button type="button" id="random">Random frame</button>
+</div>
+<p id="loading" role="status">Loading photos…</p>
+<div class="grid" data-top="{}">
+<figure class="tea photo"><img data-src="img/t/001.jpg" data-full="img/f/001.jpg" width="1400" height="1050" alt="Tea on two mysteries" loading="lazy" decoding="async"><figcaption>Tea on two mysteries</figcaption></figure>
+
+<figure class="tea photo"><img data-src="img/t/003.jpg" data-full="img/f/003.jpg" width="1400" height="1050" alt="Kathgolap and milk tea" loading="lazy" decoding="async"><figcaption>Kathgolap and milk tea</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/004.jpg" data-full="img/f/004.jpg" width="1400" height="1050" alt="Tea and daisies by the canal" loading="lazy" decoding="async"><figcaption>Tea and daisies by the canal</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/005.jpg" data-full="img/f/005.jpg" width="1400" height="1050" alt="A rose between the pages" loading="lazy" decoding="async"><figcaption>A rose between the pages</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/006.jpg" data-full="img/f/006.jpg" width="1400" height="1050" alt="Train through the green fields" loading="lazy" decoding="async"><figcaption>Train through the green fields</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/007.jpg" data-full="img/f/007.jpg" width="1400" height="1050" alt="Crow under a stormy sky" loading="lazy" decoding="async"><figcaption>Crow under a stormy sky</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/008.jpg" data-full="img/f/008.jpg" width="1400" height="1050" alt="Bird on an evening branch" loading="lazy" decoding="async"><figcaption>Bird on an evening branch</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/009.jpg" data-full="img/f/009.jpg" width="1400" height="1050" alt="Drongo over the lotus pond" loading="lazy" decoding="async"><figcaption>Drongo over the lotus pond</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/010.jpg" data-full="img/f/010.jpg" width="1400" height="1050" alt="A handful of silence" loading="lazy" decoding="async"><figcaption>A handful of silence</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/011.jpg" data-full="img/f/011.jpg" width="1050" height="1400" alt="Frangipani in the fork" loading="lazy" decoding="async"><figcaption>Frangipani in the fork</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/012.jpg" data-full="img/f/012.jpg" width="1400" height="1050" alt="Water lily buds" loading="lazy" decoding="async"><figcaption>Water lily buds</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/013.jpg" data-full="img/f/013.jpg" width="1400" height="1051" alt="Resting on stone" loading="lazy" decoding="async"><figcaption>Resting on stone</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/014.jpg" data-full="img/f/014.jpg" width="1400" height="1050" alt="A book among flowers" loading="lazy" decoding="async"><figcaption>A book among flowers</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/015.jpg" data-full="img/f/015.jpg" width="1400" height="1051" alt="One yellow flower" loading="lazy" decoding="async"><figcaption>One yellow flower</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/016.jpg" data-full="img/f/016.jpg" width="1400" height="1050" alt="Three blooms on the dry riverbed" loading="lazy" decoding="async"><figcaption>Three blooms on the dry riverbed</figcaption></figure>
+
+
+<figure class="flower photo"><img data-src="img/t/019.jpg" data-full="img/f/019.jpg" width="1400" height="1050" alt="Yellow daisies by the rail" loading="lazy" decoding="async"><figcaption>Yellow daisies by the rail</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/020.jpg" data-full="img/f/020.jpg" width="1400" height="1050" alt="Krishnachura overhead" loading="lazy" decoding="async"><figcaption>Krishnachura overhead</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/021.jpg" data-full="img/f/021.jpg" width="1050" height="1400" alt="A curtain of jasmine" loading="lazy" decoding="async"><figcaption>A curtain of jasmine</figcaption></figure>
+<figure class="tea"><img data-src="img/t/022.jpg" data-full="img/f/022.jpg" width="1600" height="1200" alt="Lakeside" loading="lazy" decoding="async"><figcaption>Lakeside</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/023.jpg" data-full="img/f/023.jpg" width="1400" height="1050" alt="Crow at dusk" loading="lazy" decoding="async"><figcaption>Crow at dusk</figcaption></figure>
+
+<figure class="tea"><img data-src="img/t/025.jpg" data-full="img/f/025.jpg" width="1600" height="1200" alt="Tea among yellow flowers" loading="lazy" decoding="async"><figcaption>Tea among yellow flowers</figcaption></figure>
+
+<figure class="bird photo"><img data-src="img/t/027.jpg" data-full="img/f/027.jpg" width="1050" height="1400" alt="Drongo on a branch" loading="lazy" decoding="async"><figcaption>Drongo on a branch</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/028.jpg" data-full="img/f/028.jpg" width="1400" height="1050" alt="Reflection" loading="lazy" decoding="async"><figcaption>Reflection</figcaption></figure>
+<figure class="tea"><img data-src="img/t/029.jpg" data-full="img/f/029.jpg" width="1600" height="1200" alt="Dhaka, my beloved city" loading="lazy" decoding="async"><figcaption>Dhaka, my beloved city</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/030.jpg" data-full="img/f/030.jpg" width="1400" height="1050" alt="Yellow among white" loading="lazy" decoding="async"><figcaption>Yellow among white</figcaption></figure>
+
+<figure class="flower photo"><img data-src="img/t/032.jpg" data-full="img/f/032.jpg" width="1400" height="1050" alt="Fallen frangipani" loading="lazy" decoding="async"><figcaption>Fallen frangipani</figcaption></figure>
+<figure class="tea"><img data-src="img/t/033.jpg" data-full="img/f/033.jpg" width="1600" height="1200" alt="Lemon tea on the street" loading="lazy" decoding="async"><figcaption>Lemon tea on the street</figcaption></figure>
+
+<figure class="flower photo"><img data-src="img/t/035.jpg" data-full="img/f/035.jpg" width="1400" height="1051" alt="Red blooms in the grass" loading="lazy" decoding="async"><figcaption>Red blooms in the grass</figcaption></figure>
+<figure class="tea"><img data-src="img/t/036.jpg" data-full="img/f/036.jpg" width="1600" height="1200" alt="Black tea and blossoms" loading="lazy" decoding="async"><figcaption>Black tea and blossoms</figcaption></figure>
+
+
+<figure class="tea"><img data-src="img/t/039.jpg" data-full="img/f/039.jpg" width="1600" height="1200" alt="Notes and tea" loading="lazy" decoding="async"><figcaption>Notes and tea</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/040.jpg" data-full="img/f/040.jpg" width="1400" height="1050" alt="Kingfisher behind the wire" loading="lazy" decoding="async"><figcaption>Kingfisher behind the wire</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/041.jpg" data-full="img/f/041.jpg" width="1400" height="1050" alt="Flowers at the station" loading="lazy" decoding="async"><figcaption>Flowers at the station</figcaption></figure>
+<figure class="tea"><img data-src="img/t/042.jpg" data-full="img/f/042.jpg" width="1600" height="1200" alt="Tea, a rose and a book" loading="lazy" decoding="async"><figcaption>Tea, a rose and a book</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/043.jpg" data-full="img/f/043.jpg" width="1400" height="1050" alt="Roses on the footpath" loading="lazy" decoding="async"><figcaption>Roses on the footpath</figcaption></figure>
+<figure class="tea"><img data-src="img/t/044.jpg" data-full="img/f/044.jpg" width="1600" height="1200" alt="Rooftop evening" loading="lazy" decoding="async"><figcaption>Rooftop evening</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/045.jpg" data-full="img/f/045.jpg" width="1400" height="1050" alt="Egret and its reflection" loading="lazy" decoding="async"><figcaption>Egret and its reflection</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/046.jpg" data-full="img/f/046.jpg" width="1400" height="1051" alt="The lone tree" loading="lazy" decoding="async"><figcaption>The lone tree</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/047.jpg" data-full="img/f/047.jpg" width="1400" height="1051" alt="Under a blue sky" loading="lazy" decoding="async"><figcaption>Under a blue sky</figcaption></figure>
+<figure class="tea"><img data-src="img/t/048.jpg" data-full="img/f/048.jpg" width="1600" height="1200" alt="Coffee under the street light" loading="lazy" decoding="async"><figcaption>Coffee under the street light</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/049.jpg" data-full="img/f/049.jpg" width="1400" height="1050" alt="Parakeet on a pole" loading="lazy" decoding="async"><figcaption>Parakeet on a pole</figcaption></figure>
+<figure class="nature photo river"><img data-src="img/t/050.jpg" data-full="img/f/050.jpg" width="1400" height="1051" alt="Storm over the water" loading="lazy" decoding="async"><figcaption>Storm over the water</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/051.jpg" data-full="img/f/051.jpg" width="1400" height="1050" alt="Against the clouds" loading="lazy" decoding="async"><figcaption>Against the clouds</figcaption></figure>
+<figure class="tea"><img data-src="img/t/052.jpg" data-full="img/f/052.jpg" width="1600" height="1200" alt="Tea on moss" loading="lazy" decoding="async"><figcaption>Tea on moss</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/053.jpg" data-full="img/f/053.jpg" width="1400" height="1050" alt="Alone on a palm leaf" loading="lazy" decoding="async"><figcaption>Alone on a palm leaf</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/054.jpg" data-full="img/f/054.jpg" width="1400" height="1050" alt="Hung out in the sun" loading="lazy" decoding="async"><figcaption>Hung out in the sun</figcaption></figure>
+<figure class="tea"><img data-src="img/t/055.jpg" data-full="img/f/055.jpg" width="1600" height="1200" alt="Bamboo bench" loading="lazy" decoding="async"><figcaption>Bamboo bench</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/056.jpg" data-full="img/f/056.jpg" width="1400" height="1050" alt="Two bee-eaters" loading="lazy" decoding="async"><figcaption>Two bee-eaters</figcaption></figure>
+<figure class="tea"><img data-src="img/t/057.jpg" data-full="img/f/057.jpg" width="1600" height="1200" alt="Rainy day reading" loading="lazy" decoding="async"><figcaption>Rainy day reading</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/058.jpg" data-full="img/f/058.jpg" width="1400" height="1050" alt="Fresh green morning" loading="lazy" decoding="async"><figcaption>Fresh green morning</figcaption></figure>
+<figure class="tea"><img data-src="img/t/059.jpg" data-full="img/f/059.jpg" width="1600" height="1200" alt="A cup on the lawn" loading="lazy" decoding="async"><figcaption>A cup on the lawn</figcaption></figure>
+<figure class="bird photo"><img data-src="img/t/060.jpg" data-full="img/f/060.jpg" width="1050" height="1400" alt="Weaver nests" loading="lazy" decoding="async"><figcaption>Weaver nests</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/061.jpg" data-full="img/f/061.jpg" width="1400" height="1051" alt="Frangipani by the lake" loading="lazy" decoding="async"><figcaption>Frangipani by the lake</figcaption></figure>
+<figure class="tea"><img data-src="img/t/062.jpg" data-full="img/f/062.jpg" width="1600" height="1200" alt="Tea and snacks" loading="lazy" decoding="async"><figcaption>Tea and snacks</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/063.jpg" data-full="img/f/063.jpg" width="1400" height="1050" alt="Palm against the sky" loading="lazy" decoding="async"><figcaption>Palm against the sky</figcaption></figure>
+<figure class="tea"><img data-src="img/t/064.jpg" data-full="img/f/064.jpg" width="1600" height="1200" alt="Rose in the park" loading="lazy" decoding="async"><figcaption>Rose in the park</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/065.jpg" data-full="img/f/065.jpg" width="1400" height="1050" alt="Red on green" loading="lazy" decoding="async"><figcaption>Red on green</figcaption></figure>
+<figure class="tea"><img data-src="img/t/066.jpg" data-full="img/f/066.jpg" width="1600" height="1200" alt="Red blossoms" loading="lazy" decoding="async"><figcaption>Red blossoms</figcaption></figure>
+<figure class="nature photo river"><img data-src="img/t/067.jpg" data-full="img/f/067.jpg" width="1400" height="1050" alt="Evening on the river" loading="lazy" decoding="async"><figcaption>Evening on the river</figcaption></figure>
+<figure class="tea"><img data-src="img/t/068.jpg" data-full="img/f/068.jpg" width="1600" height="1200" alt="Tea and frangipani by the road" loading="lazy" decoding="async"><figcaption>Tea and frangipani by the road</figcaption></figure>
+
+<figure class="tea"><img data-src="img/t/070.jpg" data-full="img/f/070.jpg" width="1600" height="1200" alt="Old red walls" loading="lazy" decoding="async"><figcaption>Old red walls</figcaption></figure>
+<figure class="flower photo"><img data-src="img/t/071.jpg" data-full="img/f/071.jpg" width="1400" height="1050" alt="Marigold on clover" loading="lazy" decoding="async"><figcaption>Marigold on clover</figcaption></figure>
+
+
+
+
+<figure class="tea"><img data-src="img/t/076.jpg" data-full="img/f/076.jpg" width="1600" height="1200" alt="Pink flower and tea" loading="lazy" decoding="async"><figcaption>Pink flower and tea</figcaption></figure>
+
+<figure class="tea"><img data-src="img/t/078.jpg" data-full="img/f/078.jpg" width="1600" height="1200" alt="Evening on the tracks" loading="lazy" decoding="async"><figcaption>Evening on the tracks</figcaption></figure>
+
+<figure class="tea"><img data-src="img/t/080.jpg" data-full="img/f/080.jpg" width="1600" height="1200" alt="Canal-side evening" loading="lazy" decoding="async"><figcaption>Canal-side evening</figcaption></figure>
+<figure class="nature photo river"><img data-src="img/t/081.jpg" data-full="img/f/081.jpg" width="1400" height="1050" alt="Boats at sunset" loading="lazy" decoding="async"><figcaption>Boats at sunset</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/082.jpg" data-full="img/f/082.jpg" width="1400" height="1050" alt="Boat on the dry riverbed" loading="lazy" decoding="async"><figcaption>Boat on the dry riverbed</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/083.jpg" data-full="img/f/083.jpg" width="1400" height="1051" alt="Ferry at sundown" loading="lazy" decoding="async"><figcaption>Ferry at sundown</figcaption></figure>
+
+<figure class="photo river"><img data-src="img/t/085.jpg" data-full="img/f/085.jpg" width="1400" height="961" alt="Lone boat on blue water" loading="lazy" decoding="async"><figcaption>Lone boat on blue water</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/086.jpg" data-full="img/f/086.jpg" width="1400" height="1050" alt="Reflections among the wheat" loading="lazy" decoding="async"><figcaption>Reflections among the wheat</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/087.jpg" data-full="img/f/087.jpg" width="1400" height="1051" alt="Boats in the waves" loading="lazy" decoding="async"><figcaption>Boats in the waves</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/088.jpg" data-full="img/f/088.jpg" width="1400" height="1051" alt="The boatman" loading="lazy" decoding="async"><figcaption>The boatman</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/089.jpg" data-full="img/f/089.jpg" width="1400" height="1050" alt="Paddling past the blocks" loading="lazy" decoding="async"><figcaption>Paddling past the blocks</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/090.jpg" data-full="img/f/090.jpg" width="1400" height="1051" alt="Cargo boat under grey skies" loading="lazy" decoding="async"><figcaption>Cargo boat under grey skies</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/091.jpg" data-full="img/f/091.jpg" width="1400" height="1050" alt="Concrete blocks on the bank" loading="lazy" decoding="async"><figcaption>Concrete blocks on the bank</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/092.jpg" data-full="img/f/092.jpg" width="1400" height="1050" alt="Boats by the embankment" loading="lazy" decoding="async"><figcaption>Boats by the embankment</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/093.jpg" data-full="img/f/093.jpg" width="1400" height="1050" alt="Where the river bends" loading="lazy" decoding="async"><figcaption>Where the river bends</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/094.jpg" data-full="img/f/094.jpg" width="1400" height="1050" alt="An afternoon by the river" loading="lazy" decoding="async"><figcaption>An afternoon by the river</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/095.jpg" data-full="img/f/095.jpg" width="1400" height="1050" alt="Golden wake" loading="lazy" decoding="async"><figcaption>Golden wake</figcaption></figure>
+<figure class="photo river"><img data-src="img/t/096.jpg" data-full="img/f/096.jpg" width="1400" height="1050" alt="Sunset with fishing boats" loading="lazy" decoding="async"><figcaption>Sunset with fishing boats</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/097.jpg" data-full="img/f/097.jpg" width="1400" height="1050" alt="Full moon over yellow blooms" loading="lazy" decoding="async"><figcaption>Full moon over yellow blooms</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/098.jpg" data-full="img/f/098.jpg" width="1400" height="1050" alt="Moon over the lake" loading="lazy" decoding="async"><figcaption>Moon over the lake</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/099.jpg" data-full="img/f/099.jpg" width="1400" height="1050" alt="Night ride across the bridge" loading="lazy" decoding="async"><figcaption>Night ride across the bridge</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/100.jpg" data-full="img/f/100.jpg" width="1400" height="1050" alt="Six little candles" loading="lazy" decoding="async"><figcaption>Six little candles</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/101.jpg" data-full="img/f/101.jpg" width="1050" height="1400" alt="One candle in the dark" loading="lazy" decoding="async"><figcaption>One candle in the dark</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/102.jpg" data-full="img/f/102.jpg" width="1400" height="1050" alt="Blue hour over the rooftops" loading="lazy" decoding="async"><figcaption>Blue hour over the rooftops</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/103.jpg" data-full="img/f/103.jpg" width="1400" height="1050" alt="Moon behind the clouds" loading="lazy" decoding="async"><figcaption>Moon behind the clouds</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/104.jpg" data-full="img/f/104.jpg" width="1400" height="1050" alt="Palm and krishnachura at night" loading="lazy" decoding="async"><figcaption>Palm and krishnachura at night</figcaption></figure>
+<figure class="tea photo night"><img data-src="img/t/105.jpg" data-full="img/f/105.jpg" width="1400" height="1050" alt="Two cups, Ahsan Manzil" loading="lazy" decoding="async"><figcaption>Two cups, Ahsan Manzil</figcaption></figure>
+<figure class="flower photo night"><img data-src="img/t/106.jpg" data-full="img/f/106.jpg" width="1400" height="1050" alt="Red frangipani on the street" loading="lazy" decoding="async"><figcaption>Red frangipani on the street</figcaption></figure>
+<figure class="tea photo night"><img data-src="img/t/107.jpg" data-full="img/f/107.jpg" width="1400" height="1050" alt="Three glasses under fairy lights" loading="lazy" decoding="async"><figcaption>Three glasses under fairy lights</figcaption></figure>
+
+<figure class="flower photo night"><img data-src="img/t/109.jpg" data-full="img/f/109.jpg" width="1050" height="1400" alt="Bougainvillea by lamplight" loading="lazy" decoding="async"><figcaption>Bougainvillea by lamplight</figcaption></figure>
+
+<figure class="photo night"><img data-src="img/t/111.jpg" data-full="img/f/111.jpg" width="1400" height="1050" alt="Moon through the leaves" loading="lazy" decoding="async"><figcaption>Moon through the leaves</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/112.jpg" data-full="img/f/112.jpg" width="1400" height="1050" alt="Curzon Hall in festive lights" loading="lazy" decoding="async"><figcaption>Curzon Hall in festive lights</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/113.jpg" data-full="img/f/113.jpg" width="1400" height="1050" alt="Crescent over Curzon Hall" loading="lazy" decoding="async"><figcaption>Crescent over Curzon Hall</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/114.jpg" data-full="img/f/114.jpg" width="1400" height="1050" alt="Arches of light" loading="lazy" decoding="async"><figcaption>Arches of light</figcaption></figure>
+<figure class="photo night"><img data-src="img/t/115.jpg" data-full="img/f/115.jpg" width="1400" height="1050" alt="Rainy night in Gulshan" loading="lazy" decoding="async"><figcaption>Rainy night in Gulshan</figcaption></figure>
+
+<figure class="nature photo"><img data-src="img/t/117.jpg" data-full="img/f/117.jpg" width="1400" height="1050" alt="Four trees in still water" loading="lazy" decoding="async"><figcaption>Four trees in still water</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/118.jpg" data-full="img/f/118.jpg" width="1400" height="1051" alt="Green fields, grey sky" loading="lazy" decoding="async"><figcaption>Green fields, grey sky</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/119.jpg" data-full="img/f/119.jpg" width="1400" height="1051" alt="Path through the paddy" loading="lazy" decoding="async"><figcaption>Path through the paddy</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/120.jpg" data-full="img/f/120.jpg" width="1400" height="1051" alt="Clouds over the paddy" loading="lazy" decoding="async"><figcaption>Clouds over the paddy</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/121.jpg" data-full="img/f/121.jpg" width="1400" height="1050" alt="Krishnachura canopy" loading="lazy" decoding="async"><figcaption>Krishnachura canopy</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/122.jpg" data-full="img/f/122.jpg" width="1400" height="1051" alt="Blue sky and the field path" loading="lazy" decoding="async"><figcaption>Blue sky and the field path</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/123.jpg" data-full="img/f/123.jpg" width="1400" height="1051" alt="Farmer in the green" loading="lazy" decoding="async"><figcaption>Farmer in the green</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/124.jpg" data-full="img/f/124.jpg" width="1400" height="1051" alt="Mirror pond" loading="lazy" decoding="async"><figcaption>Mirror pond</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/125.jpg" data-full="img/f/125.jpg" width="1400" height="1051" alt="Misty dawn fields" loading="lazy" decoding="async"><figcaption>Misty dawn fields</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/126.jpg" data-full="img/f/126.jpg" width="1400" height="1051" alt="Cloud ripples" loading="lazy" decoding="async"><figcaption>Cloud ripples</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/127.jpg" data-full="img/f/127.jpg" width="1400" height="1051" alt="Reaching upward" loading="lazy" decoding="async"><figcaption>Reaching upward</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/128.jpg" data-full="img/f/128.jpg" width="1400" height="1051" alt="Autumn crowns" loading="lazy" decoding="async"><figcaption>Autumn crowns</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/129.jpg" data-full="img/f/129.jpg" width="1400" height="1051" alt="Golden branches" loading="lazy" decoding="async"><figcaption>Golden branches</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/130.jpg" data-full="img/f/130.jpg" width="1400" height="1051" alt="Bare boughs" loading="lazy" decoding="async"><figcaption>Bare boughs</figcaption></figure>
+<figure class="nature photo"><img data-src="img/t/131.jpg" data-full="img/f/131.jpg" width="1400" height="1050" alt="Morning clouds through trees" loading="lazy" decoding="async"><figcaption>Morning clouds through trees</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/132.jpg" data-full="img/f/132.jpg" width="1400" height="1050" alt="Intercity at Sardah Road" loading="lazy" decoding="async"><figcaption>Intercity at Sardah Road</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/133.jpg" data-full="img/f/133.jpg" width="1050" height="1400" alt="Freight train and open track" loading="lazy" decoding="async"><figcaption>Freight train and open track</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/134.jpg" data-full="img/f/134.jpg" width="1400" height="1049" alt="Two boys by the tracks" loading="lazy" decoding="async"><figcaption>Two boys by the tracks</figcaption></figure>
+
+
+<figure class="city photo"><img data-src="img/t/137.jpg" data-full="img/f/137.jpg" width="1400" height="1050" alt="Curve of the line" loading="lazy" decoding="async"><figcaption>Curve of the line</figcaption></figure>
+
+
+<figure class="city photo"><img data-src="img/t/140.jpg" data-full="img/f/140.jpg" width="1400" height="1050" alt="Train over the old bridge" loading="lazy" decoding="async"><figcaption>Train over the old bridge</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/141.jpg" data-full="img/f/141.jpg" width="1400" height="1050" alt="At the metro station" loading="lazy" decoding="async"><figcaption>At the metro station</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/142.jpg" data-full="img/f/142.jpg" width="1400" height="1050" alt="Railway tea at sunrise" loading="lazy" decoding="async"><figcaption>Railway tea at sunrise</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/143.jpg" data-full="img/f/143.jpg" width="1400" height="1050" alt="Across the station fence" loading="lazy" decoding="async"><figcaption>Across the station fence</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/144.jpg" data-full="img/f/144.jpg" width="1400" height="1050" alt="Ship on the grey river" loading="lazy" decoding="async"><figcaption>Ship on the grey river</figcaption></figure>
+<figure class="city photo night"><img data-src="img/t/145.jpg" data-full="img/f/145.jpg" width="1400" height="1050" alt="Moonlit evening in the city" loading="lazy" decoding="async"><figcaption>Moonlit evening in the city</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/146.jpg" data-full="img/f/146.jpg" width="1400" height="1050" alt="Pink bloom by the road" loading="lazy" decoding="async"><figcaption>Pink bloom by the road</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/147.jpg" data-full="img/f/147.jpg" width="1400" height="1051" alt="Tea between the launches" loading="lazy" decoding="async"><figcaption>Tea between the launches</figcaption></figure>
+<figure class="city photo"><img data-src="img/t/148.jpg" data-full="img/f/148.jpg" width="1400" height="1050" alt="Brishti Bilash on the train" loading="lazy" decoding="async"><figcaption>Brishti Bilash on the train</figcaption></figure>
+
+<figure class="tea photo"><img data-src="img/t/150.jpg" data-full="img/f/150.jpg" width="1400" height="1050" alt="Biscuits around the cup" loading="lazy" decoding="async"><figcaption>Biscuits around the cup</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/151.jpg" data-full="img/f/151.jpg" width="1400" height="1050" alt="Tea and shiuli by the railing" loading="lazy" decoding="async"><figcaption>Tea and shiuli by the railing</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/152.jpg" data-full="img/f/152.jpg" width="1400" height="1050" alt="Red cup after the rain" loading="lazy" decoding="async"><figcaption>Red cup after the rain</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/153.jpg" data-full="img/f/153.jpg" width="1400" height="1050" alt="Sunrise tea among dry leaves" loading="lazy" decoding="async"><figcaption>Sunrise tea among dry leaves</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/154.jpg" data-full="img/f/154.jpg" width="1400" height="1050" alt="Tea on the red ledge" loading="lazy" decoding="async"><figcaption>Tea on the red ledge</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/155.jpg" data-full="img/f/155.jpg" width="1400" height="1050" alt="A cup on the long wall" loading="lazy" decoding="async"><figcaption>A cup on the long wall</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/156.jpg" data-full="img/f/156.jpg" width="1400" height="1050" alt="Red tea at sundown" loading="lazy" decoding="async"><figcaption>Red tea at sundown</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/157.jpg" data-full="img/f/157.jpg" width="1400" height="1050" alt="Srabon clouds and tea" loading="lazy" decoding="async"><figcaption>Srabon clouds and tea</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/158.jpg" data-full="img/f/158.jpg" width="1400" height="1050" alt="Coffee with Brishti Bilash" loading="lazy" decoding="async"><figcaption>Coffee with Brishti Bilash</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/159.jpg" data-full="img/f/159.jpg" width="1400" height="1050" alt="Tea and krishnachura" loading="lazy" decoding="async"><figcaption>Tea and krishnachura</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/160.jpg" data-full="img/f/160.jpg" width="1400" height="1050" alt="Rooftop tea over the city" loading="lazy" decoding="async"><figcaption>Rooftop tea over the city</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/161.jpg" data-full="img/f/161.jpg" width="1400" height="1050" alt="Singara and tea" loading="lazy" decoding="async"><figcaption>Singara and tea</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/162.jpg" data-full="img/f/162.jpg" width="1400" height="1050" alt="A cup among fallen petals" loading="lazy" decoding="async"><figcaption>A cup among fallen petals</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/163.jpg" data-full="img/f/163.jpg" width="1400" height="1051" alt="Tea on a rainy balcony" loading="lazy" decoding="async"><figcaption>Tea on a rainy balcony</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/164.jpg" data-full="img/f/164.jpg" width="1400" height="1050" alt="Milk tea and frangipani on grass" loading="lazy" decoding="async"><figcaption>Milk tea and frangipani on grass</figcaption></figure>
+<figure class="tea photo"><img data-src="img/t/165.jpg" data-full="img/f/165.jpg" width="1400" height="1050" alt="October mist and tea" loading="lazy" decoding="async"><figcaption>October mist and tea</figcaption></figure>
+</div>
+<button type="button" id="more">See more</button>
+<h2>About me</h2>
+<p>I’m Nafis Fahim. I keep a visual journal of warm cups, fallen petals, twilight skies, and the unhurried details most people walk past—collected mostly on foot around Dhaka &amp; Rajshahi.</p>
+</main>
+<footer lang="en">
+<ul>
+<li><a href="https://www.instagram.com/nafis_fahim__/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg>Instagram</a></li>
+<li><a href="https://www.facebook.com/nafisfahim28" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"></path></svg>Facebook</a></li>
+<li><a href="mailto:nafisphotography28@gmail.com"><svg class="ic" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"></path></svg>nafisphotography28@gmail.com</a></li>
+</ul>
+<p>© 2026 Nafis Fahim</p>
+<button type="button" class="owner" id="owner">Login</button>
+</footer>
+<dialog class="about" aria-labelledby="about-title">
+<button type="button" aria-label="Close">×</button>
+<h2 id="about-title">Nafis Fahim</h2>
+<p>I’m Nafis Fahim. I keep a visual journal of warm cups, fallen petals, twilight skies, and the unhurried details most people walk past—collected mostly on foot around Dhaka &amp; Rajshahi.</p>
+<dl>
+<dt>Gear</dt><dd class="apps"><span><img class="cam" src="data:image/png;base64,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" alt="">vivo V60</span></dd>
+<dt>Edited with</dt><dd class="apps"><span><img src="data:image/png;base64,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" alt="" width="20" height="20">Lightroom</span><span><img src="data:image/png;base64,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" alt="" width="20" height="20">Snapseed</span></dd>
+</dl>
+</dialog>
+<dialog aria-label="Photo viewer">
+<button type="button" class="close" aria-label="Close">×</button>
+<button type="button" class="prev" aria-label="Previous photo">‹</button>
+<button type="button" class="fav" aria-pressed="false" aria-label="Favorite">♥</button>
+<img alt="">
+<p class="cap" aria-live="polite"></p>
+<button type="button" class="next" aria-label="Next photo">›</button>
+</dialog>
+<dialog class="panel" aria-label="Owner area">
+<button type="button" class="x" aria-label="Close">×</button>
+<div class="box">
+<form id="login">
+<h2>Login</h2>
+<label>Email<input id="u" type="email" autocomplete="username" autocapitalize="none" required=""></label>
+<label>Password<input id="p" type="password" autocomplete="current-password" required=""></label>
+<button class="main" type="submit">Login</button>
+<p class="msg" role="alert"></p>
+</form>
+<form id="upload" hidden="">
+<h2>Upload new photo</h2>
+<label>Category<select id="cat" required="">
+<option value="">Select category</option>
+<option value="tea">Brew</option>
+<option value="flower">Blooms</option>
+<option value="nature">Nature</option>
+<option value="city">Streets</option>
+<option value="bird">Wings</option>
+<option value="river">River</option>
+<option value="night">Nights</option>
+</select></label>
+<label>Photo<input id="file" type="file" accept="image/*" required=""></label>
+<img id="preview" alt="Preview" hidden="">
+<label>Title (optional)<input id="ptitle" maxlength="60"></label>
+<label>Place (optional)<input id="ploc" maxlength="60"></label>
+<label>Story (optional)<input id="pstory" maxlength="160"></label>
+<button class="main" type="submit">Upload</button>
+<p class="msg" role="status"></p>
+<ul id="mine"></ul>
+<div class="row"><button type="button" id="pickopen">Set top order</button><button type="button" id="delopen">Delete photos</button><button type="button" id="save">Download updated website</button><button type="button" id="logout">Logout</button></div>
+</form>
+<div id="delview" hidden="">
+<h2>Delete photos</h2>
+<label>Category<select id="delcat"></select></label>
+<p>Tap the photos you want to delete, then press Delete.</p>
+<div class="thumbs" id="delthumbs"></div>
+<div class="bar"><button type="button" id="delgo">Delete</button><button type="button" id="delback">Back</button></div>
+</div>
+<div id="pickview" hidden="">
+<h2>Set top order</h2>
+<label>Category<select id="pickcat">
+<option value="all">Archive</option>
+<option value="tea">Brew</option>
+<option value="flower">Blooms</option>
+<option value="nature">Nature</option>
+<option value="city">Streets</option>
+<option value="bird">Wings</option>
+<option value="river">River</option>
+<option value="night">Nights</option>
+</select></label>
+<p>Tap photos in the order you want them. Tap again to remove.</p>
+<div class="thumbs"></div>
+<div class="bar"><button type="button" id="picksave">Save</button><button type="button" id="pickclear">Clear</button><button type="button" id="pickback">Back</button></div>
+<p class="msg" role="status"></p>
+</div>
+</div>
+</dialog>
+<script id="snap">const SNAP=document.documentElement.outerHTML;</script><script>
+// Dark mode
+const root=document.documentElement,tb=document.querySelector('.theme');
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+const label=()=>{const d=isDark();tb.textContent=d?'☀':'☾';tb.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');tb.title=tb.getAttribute('aria-label');};
+try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t;}catch(e){}
+label();
+tb.onclick=()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme);}catch(e){}label();};
+
+// Photo info: add location and camera details here, using the photo's caption as the key.
+// Example: 'Lakeside':{loc:'Hatirjheel, Evening',shot:'Shot on <phone> · f/1.8 · 1/120s · ISO 100'},
+// ISO and shutter values marked ≈ are estimates, not camera data.
+const INFO={
+"Candles, a watch and a cup":{"loc": "Table, Night"},
+"Biscuits around the cup":{"loc": "Tabletop"},
+"Tea and shiuli by the railing":{"loc": "Riverside walk"},
+"Red cup after the rain":{"loc": "Wet steps"},
+"Sunrise tea among dry leaves":{"loc": "Riverside, Sunrise"},
+"Tea on the red ledge":{"loc": "City square"},
+"A cup on the long wall":{"loc": "Roadside"},
+"Red tea at sundown":{"loc": "Riverside, Sunset"},
+"Srabon clouds and tea":{"loc": "Wooden bench"},
+"Coffee with Brishti Bilash":{"loc": "At home"},
+"Tea and krishnachura":{"loc": "Marble table"},
+"Rooftop tea over the city":{"loc": "Rooftop, Dusk"},
+"Singara and tea":{"loc": "At the desk"},
+"A cup among fallen petals":{"loc": "Park walk"},
+"Tea on a rainy balcony":{"loc": "Balcony, Rainy day"},
+"Milk tea and frangipani on grass":{"loc": "Lawn"},
+"October mist and tea":{"loc": "Stone bench"},
+"Train through the green fields":{"loc": "From the train"},
+"Crow under a stormy sky":{"loc": "Open sky"},
+"Drongo over the lotus pond":{"loc": "Lotus pond"},
+"A handful of silence":{"loc": "Rooftop"},
+"Bird on an evening branch":{"loc": "Open sky, Dusk"},
+"Three blooms on the dry riverbed":{"loc": "Riverbed"},
+"Two frangipani on the grass":{"loc": "Lawn"},
+"A circle of frangipani":{"loc": "Garden"},
+"Yellow daisies by the rail":{"loc": "Trackside"},
+"Krishnachura overhead":{"loc": "Under the krishnachura"},
+"A curtain of jasmine":{"loc": "Park"},
+"Frangipani in the fork":{"loc": "On a tree"},
+"Water lily buds":{"loc": "Pond"},
+"Resting on stone":{"loc": "Lakeside", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Lakeside":{"loc": "Lakeside", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Crow at dusk":{"loc": "Rooftop, Dusk", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/500s"},
+"On the railway line":{"loc": "Railway line", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Tea among yellow flowers":{"loc": "Garden", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Bridge over the river":{"loc": "Riverside", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Drongo on a branch":{"loc": "Open sky", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/800s"},
+"Reflection":{"loc": "Roadside, After rain", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Dhaka, my beloved city":{"loc": "Dhaka", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Yellow among white":{"loc": "Garden", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Sunset over the city":{"loc": "City skyline, Sunset", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/500s"},
+"Fallen frangipani":{"loc": "Garden floor", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Lemon tea on the street":{"loc": "City footpath", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Tea by the water":{"loc": "Riverbank", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Red blooms in the grass":{"loc": "Open field", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Black tea and blossoms":{"loc": "Brick pavement", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"A ship in the monsoon":{"loc": "Riverside, Monsoon", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"On the tree trunk":{"loc": "Tree-lined path", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Notes and tea":{"loc": "At the desk", "shot": "Shot on vivo V60 · ISO ≈400 · ≈1/50s"},
+"Kingfisher behind the wire":{"loc": "Waterside", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/800s"},
+"Flowers at the station":{"loc": "Railway station", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Tea, a rose and a book":{"loc": "Park", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Roses on the footpath":{"loc": "City footpath", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Rooftop evening":{"loc": "Rooftop, Evening", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Egret and its reflection":{"loc": "Wetland", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/500s"},
+"The lone tree":{"loc": "Countryside", "shot": "Shot on vivo V60 · ISO ≈50 · ≈1/1000s"},
+"Under a blue sky":{"loc": "Rooftop, Blue sky", "shot": "Shot on vivo V60 · ISO ≈50 · ≈1/1000s"},
+"Coffee under the street light":{"loc": "Street, Night", "shot": "Shot on vivo V60 · ISO ≈800 · ≈1/30s"},
+"Parakeet on a pole":{"loc": "Open sky", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/800s"},
+"Storm over the water":{"loc": "Riverside, Storm", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Against the clouds":{"loc": "Under the clouds", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Tea on moss":{"loc": "Mossy ground", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Alone on a palm leaf":{"loc": "Open sky", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/800s"},
+"At the metro station":{"loc": "Metro station", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Hung out in the sun":{"loc": "Open air", "shot": "Shot on vivo V60 · ISO ≈50 · ≈1/1000s"},
+"Bamboo bench":{"loc": "Countryside", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Two bee-eaters":{"loc": "Open sky", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/800s"},
+"Rainy day reading":{"loc": "Window, Rainy day", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Fresh green morning":{"loc": "Garden, Morning", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"A cup on the lawn":{"loc": "Campus lawn", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Weaver nests":{"loc": "Under the trees", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/800s"},
+"Frangipani by the lake":{"loc": "Lakeside", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Tea and snacks":{"loc": "At the desk", "shot": "Shot on vivo V60 · ISO ≈400 · ≈1/50s"},
+"Palm against the sky":{"loc": "Under the sun", "shot": "Shot on vivo V60 · ISO ≈50 · ≈1/1000s"},
+"Rose in the park":{"loc": "Park", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Red on green":{"loc": "Garden", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Red blossoms":{"loc": "Courtyard", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Evening on the river":{"loc": "Riverside, Evening", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/500s"},
+"One yellow flower":{"loc": "Flower field", "shot": "Shot on vivo V60 · ISO ≈50 · ≈1/1000s"},
+"Tea and frangipani by the road":{"loc": "Roadside, Evening", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Kingfisher by the water":{"loc": "Waterside", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/800s"},
+"Old red walls":{"loc": "Campus lawn", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Marigold on clover":{"loc": "Clover patch", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Moonlit evening in the city":{"loc": "City street, Night", "shot": "Shot on vivo V60 · ISO ≈800 · ≈1/30s"},
+"Crow on bamboo":{"loc": "Open sky", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/800s"},
+"By the boats":{"loc": "Boat ghat", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Frangipani in bloom":{"loc": "Garden", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Window bookshop":{"loc": "Window side", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Pink flower and tea":{"loc": "On old wood", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Pink after rain":{"loc": "Walkway, After rain", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Evening on the tracks":{"loc": "Trackside, Evening", "shot": "Shot on vivo V60 · ISO ≈800 · ≈1/30s"},
+"Lotus by the lake":{"loc": "Lakeside", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"A book among flowers":{"loc": "Garden", "shot": "Shot on vivo V60 · ISO ≈125 · ≈1/250s"},
+"Canal-side evening":{"loc": "Canal side, Night", "shot": "Shot on vivo V60 · ISO ≈800 · ≈1/30s"},
+"Boats at sunset":{"loc": "River, Sunset", "shot": "Shot on vivo V60 · ISO ≈100 · ≈1/500s"},
+};
+document.querySelectorAll('.grid figure').forEach(f=>{
+  const d=INFO[f.querySelector('img').alt];
+  if(!d)return;
+  if(d.loc){let l=f.querySelector('.loc');if(!l){l=document.createElement('span');l.className='loc';f.querySelector('figcaption').append(l);}l.textContent='📍 '+d.loc;}
+  if(d.shot)f.dataset.shot=d.shot;
+});
+
+// One or two lines for each photo. Change them to your own words.
+const STORY={
+"Candles, a watch and a cup":"ঘড়ি চলে, শিখা জ্বলে, কাপে জমে সময়।",
+"Biscuits around the cup":"চায়ের চারপাশে বিস্কুটের আসর।",
+"Tea and shiuli by the railing":"শিউলি আর চায়ে ভোরের গল্প।",
+"Red cup after the rain":"ভেজা সিঁড়িতে লাল উষ্ণতা।",
+"Sunrise tea among dry leaves":"শুকনো পাতা, নতুন সূর্য আর এক কাপ চা।",
+"Tea on the red ledge":"লাল ইটের ওপর একলা বিকেল।",
+"A cup on the long wall":"পথ লম্বা, চুমুকটা ধীর।",
+"Red tea at sundown":"অস্ত আলোয় লাল চায়ের দীপ্তি।",
+"Srabon clouds and tea":"শ্রাবণের মেঘ, বই আর চা।",
+"Coffee with Brishti Bilash":"বৃষ্টি বিলাসের পাতায় কফির ঘ্রাণ।",
+"Tea and krishnachura":"চায়ের পাশে কৃষ্ণচূড়ার আগুন।",
+"Rooftop tea over the city":"ধূসর শহরে এক কাপ কমলা আলো।",
+"Singara and tea":"সিঙ্গারা আর চা, কাজের বিরতি।",
+"A cup among fallen petals":"ঝরা পাপড়ির মাঝে চায়ের কাপ।",
+"Tea on a rainy balcony":"বৃষ্টির শহর, হাতে লাল চা।",
+"Milk tea and frangipani on grass":"সবুজ ঘাসে চা আর কাঠগোলাপ।",
+"October mist and tea":"অক্টোবরের বাতাসে ঝরে যাক বিষণ্নতা।",
+"Train through the green fields":"জানালার পাশে ছুটে চলে সবুজ বাংলা।",
+"Crow under a stormy sky":"মেঘভাঙা আলোয় একলা প্রহরী।",
+"Drongo over the lotus pond":"পদ্মবনের ওপর এক কালো অপেক্ষা।",
+"A handful of silence":"এক মুঠো নীরবতা..",
+"Bird on an evening branch":"গোধূলির ডালে একলা অতিথি।",
+"Three blooms on the dry riverbed":"শুকনো নদীর বুকে তিনটি রঙিন গল্প।",
+"Two frangipani on the grass":"সবুজের বুকে দুটি হলুদ হাসি।",
+"A circle of frangipani":"পাতার কোলে কাঠগোলাপের আসর।",
+"Yellow daisies by the rail":"মরচে ধরা লোহার পাশে হলুদ আলো।",
+"Krishnachura overhead":"মাথার ওপর লাল-সবুজের আকাশ।",
+"A curtain of jasmine":"হাতে ধরা একরাশ সুবাস।",
+"Frangipani in the fork":"বাকলের ভাঁজে একটি কোমল ফুল।",
+"Water lily buds":"পদ্মপাতার ভিড়ে লাল কুঁড়িরা জাগে।",
+"Full moon over yellow blooms":"হলুদ ফুলের পাশে পূর্ণিমা জেগে থাকে।",
+"Moon over the lake":"জলে শহরের আলো, আকাশে চাঁদ।",
+"Night ride across the bridge":"জানালার ওপারে আলো ছুটে যায়।",
+"Six little candles":"ছয়টি শিখা, ছয় রকম রঙ।",
+"One candle in the dark":"অন্ধকারে একটি আলোই যথেষ্ট।",
+"Blue hour over the rooftops":"নীল আকাশে গোলাপি বিদায়।",
+"Moon behind the clouds":"মেঘের ফাঁকে চাঁদ, জানালায় জানালায় আলো।",
+"Palm and krishnachura at night":"রাতেও কৃষ্ণচূড়ার আগুন নেভে না।",
+"Two cups, Ahsan Manzil":"দুই কাপে পুরোনো ঢাকার গল্প।",
+"Red frangipani on the street":"ব্যস্ত পথের ধারে একটি লাল ফুল।",
+"Three glasses under fairy lights":"তিন গ্লাস চা, এক সন্ধ্যার আড্ডা।",
+"Tea on the rail":"রেললাইনে রাখা এক কাপ অপেক্ষা।",
+"Bougainvillea by lamplight":"বাতির আলোয় বাগানবিলাস।",
+"Rainy night tea":"বৃষ্টির রাতে চায়ের উষ্ণতা।",
+"Moon through the leaves":"পাতার ফাঁকে চাঁদের চুপ কথা।",
+
+"Resting on stone":"পাথরের বুকে একটু বিশ্রাম।",
+"Lakeside":"এক কাপ চা, সামনে শান্ত জল।",
+"Crow at dusk":"দিনের শেষ আলোয় একলা কাক।",
+"On the railway line":"রেললাইন চলে যায়, ফুলগুলো থেকে যায়।",
+"Tea among yellow flowers":"হলুদ ফুলের মাঝে চায়ের অবসর।",
+"Bridge over the river":"নদী ধীরে বয়, সেতু চেয়ে থাকে।",
+"Drongo on a branch":"ডালে বসে সে আকাশ মাপে।",
+"Reflection":"জলে নিজেকেই দেখে এক লাল ফুল।",
+"Dhaka, my beloved city":"এক কাপে ধরা আমার প্রিয় শহর।",
+"Yellow among white":"সবুজ-সাদার ভিড়ে একটুকরো রোদ।",
+"Sunset over the city":"সূর্য নামে, শহর তখনও জেগে।",
+"Fallen frangipani":"ঝরে গিয়েও ফুল সুন্দর থাকে।",
+"Lemon tea on the street":"পথের ধারে লেবু চায়ের বিরতি।",
+"Tea by the water":"জলের ধারে চা, মনটাও ধীর।",
+"Red blooms in the grass":"ঘাসের ভিড়ে লাজুক লাল।",
+"Black tea and blossoms":"চায়ের পাশে ঝরা ফুলের গন্ধ।",
+"A ship in the monsoon":"মেঘলা দিনে একা এক জাহাজ।",
+"On the tree trunk":"বাকলের বুকে গোলাপি ছোঁয়া।",
+"Notes and tea":"কিছু লেখা, কিছু চা, বাকিটা নীরবতা।",
+"Kingfisher behind the wire":"ডালের জাল পেরিয়ে এক অপেক্ষা।",
+"Flowers at the station":"স্টেশনেও বসন্ত নামে।",
+"Tea, a rose and a book":"চা, গোলাপ আর একটা বই, আর কী চাই।",
+"Roses on the footpath":"ফুটপাতে ছড়িয়ে থাকা ভালোবাসা।",
+"Rooftop evening":"ছাদের কিনারে সন্ধ্যা জমে।",
+"Egret and its reflection":"নিজের ছায়ার সঙ্গে একান্ত আলাপ।",
+"The lone tree":"একটি গাছ, তার অনেক গল্প।",
+"Under a blue sky":"নীল আকাশের নিচে ছোট্ট রাজত্ব।",
+"Coffee under the street light":"রাতের আলোয় কফি একা নয়।",
+"Parakeet on a pole":"উঁচু খুঁটিতে সবুজ অতিথি।",
+"Storm over the water":"ঝড় আসে, মুহূর্তটা ধরে রাখি।",
+"Against the clouds":"মেঘের গায়ে ফুলের আঁকিবুঁকি।",
+"Tea on moss":"শ্যাওলার বিছানায় চায়ের ঘুম।",
+"Alone on a palm leaf":"ধূসর আকাশ, একলা পাখি।",
+"At the metro station":"যাত্রা থামে না, শহরও না।",
+"Hung out in the sun":"রোদে শুকাতে দিলাম একগুচ্ছ হাসি।",
+"Bamboo bench":"বাঁশের মাচায় গ্রামের চা।",
+"Two bee-eaters":"দুজনের নীরব গল্প।",
+"Rainy day reading":"বৃষ্টি, বই আর এক কাপ চা।",
+"Fresh green morning":"সকালটা আজ বড্ড সবুজ।",
+"A cup on the lawn":"ঘাসের ওপর শহরের নাম।",
+"Weaver nests":"ঝুলন্ত ঘরে ছোট ছোট সংসার।",
+"Frangipani by the lake":"জলের পাশে সাদা-হলুদ কবিতা।",
+"Tea and snacks":"কাজের ফাঁকে একটু উষ্ণতা।",
+"Palm against the sky":"আকাশ ছুঁতে চাওয়া এক গাছ।",
+"Rose in the park":"বনের ছায়ায় গোলাপ আর চা।",
+"Red on green":"সবুজের বুকে লাল স্পন্দন।",
+"Red blossoms":"ঝরা ফুলেরা ঘিরে রাখে কাপ।",
+"Evening on the river":"নদীর সন্ধ্যায় একলা নৌকা।",
+"One yellow flower":"আঙুলের ডগায় একটুখানি রোদ।",
+"Tea and frangipani by the road":"পথ, চা আর একটা কাঠগোলাপ।",
+"Kingfisher by the water":"জলের আয়নায় নীল অপেক্ষা।",
+"Old red walls":"লাল দেয়ালে সময় থেমে আছে।",
+"Marigold on clover":"সবুজ ভিড়ে কমলা আগুন।",
+"Moonlit evening in the city":"চাঁদের নিচে শহরের আড্ডা।",
+"Crow on bamboo":"বাঁশের চূড়ায় একাকী প্রহর।",
+"By the boats":"নৌকা বাঁধা, চা খোলা।",
+"Frangipani in bloom":"পাতার কোলে ফুটে থাকা আলো।",
+"Window bookshop":"জানালার ধারে বইয়ের দোকান।",
+"Pink flower and tea":"পুরোনো কাঠে নতুন রঙ।",
+"Pink after rain":"বৃষ্টি থেমেছে, রঙ থামেনি।",
+"Evening on the tracks":"রেলের ধারে সন্ধ্যার চুমুক।",
+"Lotus by the lake":"হ্রদের হাওয়ায় পদ্মের ঘ্রাণ।",
+"A book among flowers":"ফুলের মাঝে হারানো এক বই।",
+"Canal-side evening":"খালের ধারে রাত নামে ধীরে।",
+"Boats at sunset":"সূর্য ডোবে, নৌকা ঘরে ফেরে।",
+};
+
+// Lightbox
+const box=document.querySelector('dialog[aria-label="Photo viewer"]'),big=box.querySelector('img'),cap=box.querySelector('.cap');
+let list=[],at=0;
+function show(i){
+  at=(i+list.length)%list.length;
+  const f=list[at],img=f.querySelector('img'),loc=f.querySelector('.loc');
+  big.src=img.dataset.full||img.dataset.src;big.alt=img.alt;
+  heart.setAttribute('aria-pressed',favs.has(img.alt));
+  cap.textContent=img.alt;
+  const info=document.createElement('small');
+  info.textContent=(loc?loc.textContent+' · ':'')+(at+1)+' / '+list.length;
+  cap.append(info);
+  if(STORY[img.alt]){const t=document.createElement('span');t.className='story';t.lang='bn';t.textContent=STORY[img.alt];cap.append(t);}
+  if(f.dataset.shot){const x=document.createElement('small');x.textContent='📷 '+f.dataset.shot+' · ✎ Lightroom, Snapseed';cap.append(x);}
+}
+function openBox(f){list=figs.filter(match).sort((a,b)=>(+a.style.order||0)-(+b.style.order||0));show(list.indexOf(f));box.showModal();document.body.style.overflow='hidden';}
+document.querySelectorAll('.grid figure').forEach(f=>{
+  f.tabIndex=0;f.setAttribute('role','button');
+  f.onclick=()=>openBox(f);
+  f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBox(f);}};
+});
+box.querySelector('.close').onclick=()=>box.close();
+box.querySelector('.prev').onclick=()=>show(at-1);
+box.querySelector('.next').onclick=()=>show(at+1);
+box.onclick=e=>{if(e.target===box)box.close();};
+box.onclose=()=>document.body.style.overflow='';
+box.onkeydown=e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1);};
+let x0=null;
+box.ontouchstart=e=>{x0=e.touches.length===1?e.touches[0].clientX:null;};
+box.ontouchend=e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(at+(d<0?1:-1));x0=null;};
+
+// Masonry: each photo takes as many 1px rows as its height
+const figs=[...document.querySelectorAll('.grid figure')];
+const fit=f=>{if(f.offsetHeight)f.style.gridRowEnd='span '+(f.offsetHeight+parseFloat(getComputedStyle(f).marginBottom));};
+const ro=new ResizeObserver(es=>es.forEach(e=>fit(e.target)));
+figs.forEach(f=>ro.observe(f));
+
+// Filter animation
+function rise(){
+  let i=0;
+  figs.forEach(f=>{f.classList.remove('rise');});
+  void document.body.offsetWidth;
+  [...figs].sort((a,b)=>(+a.style.order||0)-(+b.style.order||0)).forEach(f=>{if(!f.hidden){fit(f);f.style.animationDelay=Math.min(i++,12)*40+'ms';f.classList.add('rise');}});
+}
+
+// About card
+const about=document.querySelector('.about');
+document.querySelector('.about-btn').onclick=()=>about.showModal();
+about.querySelector('button').onclick=()=>about.close();
+about.onclick=e=>{if(e.target===about){const r=about.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)about.close();}};
+
+// Music: off until the visitor presses the button.
+// To use your own track, put its file name or link here. Left empty, a soft tune is generated.
+const MUSIC_SRC='';
+const mb=document.querySelector('.music');
+let on=false,ac,out,timer,player,step=0;
+function pluck(freq,t,vol){
+  const o=ac.createOscillator(),g=ac.createGain();
+  o.type='triangle';o.frequency.value=freq;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+2.4);
+  o.connect(g).connect(out);o.start(t);o.stop(t+2.5);
+}
+function bar(){
+  const chords=[[220,261.6,329.6,440],[174.6,220,261.6,349.2],[261.6,329.6,392,523.3],[196,246.9,293.7,392]];
+  const c=chords[step++%4],t=ac.currentTime+.05;
+  pluck(c[0]/2,t,.12);
+  [0,1,2,3,2,1].forEach((n,i)=>pluck(c[n],t+i*.55,.07));
+}
+mb.onclick=()=>{
+  on=!on;
+  if(MUSIC_SRC){
+    if(!player){player=new Audio(MUSIC_SRC);player.loop=true;player.volume=.25;}
+    on?player.play():player.pause();
+  }else if(on){
+    ac=new (window.AudioContext||window.webkitAudioContext)();
+    out=ac.createBiquadFilter();out.type='lowpass';out.frequency.value=1400;out.connect(ac.destination);
+    bar();timer=setInterval(bar,3300);
+  }else{clearInterval(timer);ac.close();}
+  mb.textContent=on?'❚❚':'♪';mb.setAttribute('aria-pressed',on);
+  mb.title=on?'Pause music':'Play music';mb.setAttribute('aria-label',mb.title);
+};
+
+// Counts, stories, favorites, random
+document.querySelectorAll('nav button').forEach(b=>{
+  const k=b.dataset.f;
+  b.dataset.name=b.textContent;
+  b.textContent=b.dataset.name+' · '+document.querySelectorAll(k==='all'?'.grid figure':'.grid figure.'+k).length;
+});
+const grid=document.querySelector('.grid'),heart=box.querySelector('.fav');
+figs.forEach(f=>{
+  const s=STORY[f.querySelector('img').alt];
+  if(!s)return;
+  const p=document.createElement('p');p.className='note';p.lang='bn';p.textContent=s;f.append(p);
+});
+document.getElementById('notes').onclick=e=>{
+  e.currentTarget.setAttribute('aria-pressed',grid.classList.toggle('stories'));
+  figs.forEach(fit);
+};
+let favs=new Set(),favFirst=false;
+try{favs=new Set(JSON.parse(localStorage.getItem('favs'))||[]);}catch(e){}
+// Archive shows a random mix: one photo from each section in turn. Section pages keep their own order.
+const mix=new Map();
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+// Top of Archive: tea, flower, bird in turn (random within each), then the other chosen photos
+const SERIAL=[
+['Lakeside','Tea among yellow flowers','Dhaka, my beloved city','Black tea and blossoms','Tea, a rose and a book','Bamboo bench'],
+['Resting on stone','On the railway line','One yellow flower','A book among flowers'],
+['Crow at dusk','Drongo on a branch','Two bee-eaters']];
+const REST=['Intercity at Sardah Road','Boats at sunset','Path through the paddy'];
+// After those come these, in a random order
+const PINNED=new Set(['Lakeside','Tea among yellow flowers','Dhaka, my beloved city','Black tea and blossoms','Frangipani in the fork','Water lily buds','Resting on stone','A book among flowers','One yellow flower','Blue sky and the field path','Farmer in the green','Mirror pond','Two bee-eaters','Concrete blocks on the bank','Cargo boat under grey skies','Boats by the embankment']);
+// Order chosen from Login > Set top order. When set, it replaces the default lists above.
+const asTop=v=>Array.isArray(v)?{all:v}:{...v};
+let TOP={};
+try{TOP=asTop(JSON.parse(document.querySelector('.grid').dataset.top||'{}'));}catch(e){}
+const topOf=k=>TOP[k]||[];
+function mixUp(){
+  mix.clear();
+  const byName=n=>figs.find(f=>f.querySelector('img').alt===n),put=f=>{if(f&&!mix.has(f))mix.set(f,mix.size);};
+  topOf('all').map(byName).forEach(put);
+  const groups=topOf('all').length?[]:SERIAL.map(g=>shuffle(g.map(byName).filter(Boolean)));
+  for(let i=0;groups.some(g=>i<g.length);i++)groups.forEach(g=>put(g[i]));
+  if(!topOf('all').length){
+    shuffle(REST.map(byName)).forEach(put);
+    shuffle(figs.filter(f=>PINNED.has(f.querySelector('img').alt))).forEach(put);
+  }
+  const pools=['tea','flower','nature','city','bird','river','night'].map(k=>shuffle(figs.filter(f=>f.classList.contains(k))));
+  let added=true;
+  while(added){
+    added=false;
+    shuffle([...pools]).forEach(p=>{
+      let f;while((f=p.pop())&&mix.has(f));
+      if(f){mix.set(f,mix.size);added=true;}
+    });
+  }
+}
+const order=()=>{
+  const list=topOf(current);
+  figs.forEach(f=>{
+    const name=f.querySelector('img').alt,i=list.indexOf(name);
+    const place=current==='all'?mix.get(f)||0:(i>-1?i:list.length);
+    f.style.order=place+(favFirst&&!favs.has(name)?10000:0);
+  });
+};
+heart.onclick=()=>{
+  const k=big.alt;
+  favs.has(k)?favs.delete(k):favs.add(k);
+  heart.setAttribute('aria-pressed',favs.has(k));
+  try{localStorage.setItem('favs',JSON.stringify([...favs]));}catch(e){}
+  order();
+};
+document.getElementById('favsort').onclick=e=>{
+  favFirst=!favFirst;e.currentTarget.setAttribute('aria-pressed',favFirst);order();apply();
+};
+document.getElementById('random').onclick=()=>{
+  const v=figs.filter(match);
+  if(v.length)openBox(v[Math.floor(Math.random()*v.length)]);
+};
+
+// Pagination: 24 photos first, then "See more". Only shown photos are downloaded.
+const PER=24,more=document.getElementById('more');
+let current='all',limit=PER;
+function match(f){return current==='all'||f.classList.contains(current);}
+function apply(){
+  const m=figs.filter(match).sort((a,b)=>(+a.style.order||0)-(+b.style.order||0));
+  // show every chosen photo on the first Archive page
+  const n=limit+Math.max(0,topOf(current).length-PER);
+  const vis=new Set(m.slice(0,n));
+  figs.forEach(f=>{
+    f.hidden=!vis.has(f);
+  });
+  more.hidden=m.length<=n;
+  loadInOrder();
+}
+
+// Show photos one at a time, in page order. The next few download early so there is less waiting.
+const AHEAD=4,loading=$id('loading');
+let run=0;
+function $id(id){return document.getElementById(id);}
+function get(f){
+  return f.got||(f.got=new Promise(done=>{
+    const img=f.querySelector('img');
+    img.onload=()=>done(true);
+    img.onerror=()=>{f.got=null;img.removeAttribute('src');done(false);};
+    img.loading='eager';img.src=img.dataset.src;
+  }));
+}
+async function loadInOrder(){
+  const id=++run;
+  const vis=figs.filter(f=>!f.hidden).sort((a,b)=>(+a.style.order||0)-(+b.style.order||0));
+  const todo=vis.filter(f=>!f.classList.contains('ready'));
+  let failed=0;
+  for(let i=0;i<todo.length;i++){
+    loading.hidden=false;
+    loading.textContent='Loading photos… '+(vis.length-todo.length+i+1)+' / '+vis.length;
+    todo.slice(i,i+AHEAD).forEach(get);
+    const ok=await get(todo[i]);
+    if(id!==run)return; // the visitor changed section
+    if(ok){todo[i].style.animationDelay='0ms';todo[i].classList.add('ready','rise');fit(todo[i]);}
+    else failed++;
+  }
+  loading.hidden=!failed;
+  if(failed)loading.textContent=failed+' photos did not load. Refresh the page to try again.';
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  current=b.dataset.f;limit=PER;order();apply();rise();
+});
+more.onclick=()=>{limit+=PER;apply();figs.forEach(f=>{if(!f.hidden)fit(f);});};
+// Owner login and photo upload
+// Deleted photos and the top order are kept in Supabase, so every visitor sees the same site.
+// The publishable key is meant to be public. Database rules allow only the owner to change anything.
+const SB='https://yfudmcirclyfxcdkcdsj.supabase.co',KEY='sb_publishable_lQzOMYMH9DWhYJ75J73ldw_ennmv5Nu';
+const ROW='/rest/v1/site_state?id=eq.1';
+let token='';
+try{token=sessionStorage.getItem('token')||'';}catch(e){}
+async function api(path,opt={}){
+  const stop=new AbortController(),t=setTimeout(()=>stop.abort(),opt.timeout||8000);
+  try{
+    const r=await fetch(SB+path,{...opt,signal:stop.signal,headers:{apikey:KEY,'Content-Type':'application/json',...opt.headers}});
+    const body=await r.json();
+    if(!r.ok)throw Object.assign(new Error(body.message||body.msg||r.status),{status:r.status});
+    return body;
+  }finally{clearTimeout(t);}
+}
+async function readState(){
+  const row=(await api(ROW+'&select=*',{cache:'no-store'}))[0];
+  if(!row)throw new Error('No saved state');
+  try{localStorage.setItem('state',JSON.stringify(row));}catch(e){}
+  return row;
+}
+async function writeState(change){
+  const rows=await api(ROW,{method:'PATCH',headers:{Authorization:'Bearer '+token,Prefer:'return=representation'},body:JSON.stringify(change)});
+  if(!rows.length)throw new Error('Not allowed');
+  try{localStorage.setItem('state',JSON.stringify(rows[0]));}catch(e){}
+}
+function failed(e){
+  if(e.status===401){logout();toast('Please log in again');}
+  else toast('Not saved. Check your internet and try again.');
+}
+const panel=document.querySelector('.panel'),loginForm=document.getElementById('login'),upForm=document.getElementById('upload');
+const $=id=>document.getElementById(id),say=(form,t)=>form.querySelector('.msg').textContent=t;
+
+// Random caption, place, story and camera line for each category
+const RANDOM={
+tea:[['A quiet cup','Rooftop','এক কাপ চায়ে থেমে থাকা বিকেল।'],['Steam and silence','Roadside','ধোঁয়া ওঠে, গল্প জমে।'],['Evening sip','Lakeside','সন্ধ্যার চুমুকে একটু শান্তি।']],
+flower:[['Soft bloom','Garden','পাপড়িতে লেগে থাকে সকালের আলো।'],['Petals in light','Park','একটি ফুল, অনেকখানি রোদ।'],['Colour of the day','Courtyard','রঙ ছড়িয়ে দিনটা হাসে।']],
+nature:[['Where the sky opens','Countryside','আকাশ যেখানে মাটিকে ছোঁয়।'],['Green stillness','Open field','সবুজের ভেতর নীরবতা থাকে।'],['A slow horizon','Village path','দিগন্ত ডাকে, পথ চলে।']],
+city:[['Passing moment','City footpath','শহর হাঁটে, মুহূর্ত থেকে যায়।'],['Along the way','Dhaka','চেনা পথে নতুন গল্প।'],['Street rhythm','Station road','ভিড়ের মাঝেও একটা ছন্দ আছে।']],
+bird:[['A small visitor','Open sky','ডানায় করে আসে একটুকরো আকাশ।'],['Waiting on the branch','Under the trees','ডালে বসে অপেক্ষা।'],['Wings at rest','Waterside','উড়াল থামিয়ে একটু জিরোনো।']],
+river:[['By the water','Riverside','নদী বয়ে চলে, মন ভেসে যায়।'],['Slow current','Boat ghat','স্রোতের সঙ্গে দিন গড়ায়।'],['Across the river','Riverbank','ওপারে আলো, এপারে ছায়া।']],
+night:[['After dark','City street, Night','রাত নামলে আলো কথা বলে।'],['Lamp and shadow','Old lane','আলো-ছায়ায় জেগে থাকা রাত।'],['Quiet night','Rooftop, Night','নীরব রাতে শহর ঘুমায় না।']]
+};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const FILES='/storage/v1/object/photos/';
+const publicUrl=n=>SB+'/storage/v1/object/public/photos/'+n;
+const sendFile=(name,blob)=>api(FILES+name,{method:'POST',timeout:60000,headers:{Authorization:'Bearer '+token,'Content-Type':'image/jpeg'},body:blob});
+const dropFile=url=>api(FILES+url.split('/').pop(),{method:'DELETE',headers:{Authorization:'Bearer '+token}}).catch(()=>{});
+function makeRecord(cat,src,w,h){
+  const [title,loc,story]=pick(RANDOM[cat]);
+  const names=new Set([...figs.map(f=>f.querySelector('img').alt),...Object.keys(INFO),...Object.keys(STORY)]);
+  let name=title,n=2;while(names.has(name))name=title+' '+n++;
+  const shot='Shot on vivo V60 · '+(cat==='night'?'ISO ≈800 · ≈1/30s':'ISO ≈125 · ≈1/250s');
+  return {id:'u'+Date.now(),at:Date.now(),cat,src,w,h,name,loc,story,shot};
+}
+function makeFigure(r,doc){
+  const f=doc.createElement('figure');f.className=r.cat+' photo';
+  Object.assign(f.dataset,{up:r.id,at:r.at,cat:r.cat,story:r.story,shot:r.shot,loc:r.loc});
+  const img=doc.createElement('img');
+  img.setAttribute('data-src',r.src);if(r.full)img.setAttribute('data-full',r.full);img.setAttribute('width',r.w);img.setAttribute('height',r.h);img.alt=r.name;img.setAttribute('loading','lazy');
+  const c=doc.createElement('figcaption'),l=doc.createElement('span');l.className='loc';l.textContent='📍 '+r.loc;c.append(r.name,l);
+  f.append(img,c);return f;
+}
+function recordOf(f){const i=f.querySelector('img'),d=f.dataset;return {id:d.up,at:+d.at,cat:d.cat,story:d.story,shot:d.shot,loc:d.loc,name:i.alt,src:i.getAttribute('data-src'),w:i.getAttribute('width'),h:i.getAttribute('height')};}
+function wire(f){
+  STORY[f.querySelector('img').alt]=f.dataset.story;
+  f.tabIndex=0;f.setAttribute('role','button');
+  f.onclick=()=>openBox(f);
+  f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBox(f);}};
+  if(!f.querySelector('.note')){const p=document.createElement('p');p.className='note';p.lang='bn';p.textContent=f.dataset.story;f.append(p);}
+  ro.observe(f);
+}
+function addToPage(r){const f=makeFigure(r,document);grid.prepend(f);figs.unshift(f);wire(f);}
+function addShared(r){addToPage(r);figs[0].dataset.shared='1';}
+function removeFromPage(id){const i=figs.findIndex(f=>f.dataset.up===id);if(i>-1){ro.unobserve(figs[i]);figs[i].remove();figs.splice(i,1);}}
+let toastTimer;
+function toast(t){
+  let el=document.getElementById('toast');
+  if(!el){el=document.createElement('p');el.id='toast';el.setAttribute('role','status');}
+  const box=document.querySelector('.panel');(box.open?box:document.body).append(el);
+  el.textContent=t;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,2500);
+}
+let gone=[];
+async function deletePhotos(list){
+  const names=list.filter(f=>!f.dataset.up).map(nameOf);
+  if(names.length){
+    try{
+      const all=[...new Set([...(await readState()).gone,...names])];
+      await writeState({gone:all});gone=all;
+    }catch(e){failed(e);return;}
+  }
+  const online=list.filter(f=>f.dataset.shared);
+  if(online.length){
+    const ids=online.map(f=>f.dataset.up);
+    try{await writeState({photos:((await readState()).photos||[]).filter(r=>!ids.includes(r.id))});}
+    catch(e){failed(e);return;}
+    for(const f of online){const i=f.querySelector('img');await dropFile(i.dataset.src);await dropFile(i.dataset.full);}
+  }
+  let kept=true;
+  for(const f of list){
+    const i=figs.indexOf(f),id=f.dataset.up;
+    if(i<0)continue;
+    ro.unobserve(f);f.remove();figs.splice(i,1);
+    if(id&&!f.dataset.shared){try{await store('readwrite',s=>s.put({id,deleted:true}));}catch(e){kept=false;}}
+  }
+  refresh();mixUp();order();apply();
+  toast(kept?'Deleted successfully':'Deleted. Download the website now to keep it.');
+}
+function refresh(){
+  document.querySelectorAll('nav button').forEach(b=>{const k=b.dataset.f;b.textContent=b.dataset.name+' · '+figs.filter(f=>k==='all'||f.classList.contains(k)).length;});
+  $('mine').replaceChildren(...figs.filter(f=>f.dataset.up).map(f=>{
+    const li=document.createElement('li'),b=document.createElement('button'),name=f.querySelector('img').alt;
+    li.append(name+' ('+$('cat').querySelector('[value="'+f.dataset.cat+'"]').textContent+(f.dataset.shared?'':', only on this device')+')',b);
+    b.type='button';b.textContent='Delete';
+    b.onclick=()=>{
+      if(b.textContent==='Delete'){b.textContent='Tap again to delete';return;}
+      deletePhotos([f]);
+    };
+    return li;
+  }));
+}
+
+// Uploaded photos are kept in this browser (IndexedDB)
+const dbReady=new Promise((ok,no)=>{const q=indexedDB.open('nf-photos',1);q.onupgradeneeded=()=>q.result.createObjectStore('p',{keyPath:'id'});q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error);});
+dbReady.catch(()=>{});
+async function store(mode,run){const db=await dbReady;return new Promise((ok,no)=>{const t=db.transaction('p',mode),q=run(t.objectStore('p'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error);});}
+figs.filter(f=>f.dataset.up).forEach(wire);
+(async()=>{
+  let state;
+  try{state=await readState();}
+  catch(e){try{state=JSON.parse(localStorage.getItem('state'));}catch(x){}}
+  if(state){
+    gone=state.gone||[];TOP=asTop(state.top||{});
+    figs.filter(f=>!f.dataset.up&&gone.includes(f.querySelector('img').alt)).forEach(f=>{ro.unobserve(f);f.remove();figs.splice(figs.indexOf(f),1);});
+  }
+  ((state&&state.photos)||[]).forEach(addShared);
+  try{
+    const all=await store('readonly',s=>s.getAll());
+    all.filter(r=>r.id!=='top'&&r.id!=='gone').sort((a,b)=>(a.at||0)-(b.at||0)).forEach(r=>{
+      if(r.deleted)removeFromPage(r.id);
+      else if(!figs.some(f=>f.dataset.up===r.id))addToPage(r);
+    });
+  }catch(e){}
+  refresh();mixUp();order();apply();rise();
+})();
+
+// Login
+let logged=!!token;
+function logout(){logged=false;token='';try{sessionStorage.removeItem('token');}catch(e){}view();}
+const view=()=>{loginForm.hidden=logged;upForm.hidden=!logged;$('pickview').hidden=true;$('delview').hidden=true;};
+$('owner').onclick=()=>{view();say(loginForm,'');say(upForm,'');panel.showModal();document.body.style.overflow='hidden';};
+panel.querySelector('.x').onclick=()=>panel.close();
+panel.onclose=()=>document.body.style.overflow='';
+loginForm.onsubmit=async e=>{
+  e.preventDefault();say(loginForm,'Checking…');
+  try{
+    const r=await api('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('u').value.trim(),password:$('p').value})});
+    token=r.access_token;logged=true;try{sessionStorage.setItem('token',token);}catch(x){}
+    loginForm.reset();say(loginForm,'');view();toast('Logged in successfully');
+  }catch(x){say(loginForm,x.status===400?'Email or password is wrong.':'Could not connect. Try again.');}
+};
+$('logout').onclick=()=>{logout();toast('Logged out successfully');};
+
+// Choose the top photos of any section by tapping them in order
+let draft={},chosen=[];
+const thumbs=panel.querySelector('#pickview .thumbs'),pickcat=$('pickcat');
+const nameOf=f=>f.querySelector('img').alt;
+const mark=()=>thumbs.querySelectorAll('button').forEach(b=>{const i=chosen.indexOf(b.dataset.name);if(i>-1)b.dataset.n=i+1;else delete b.dataset.n;b.setAttribute('aria-pressed',i>-1);});
+function showPicks(){
+  const k=pickcat.value,list=figs.filter(f=>k==='all'||f.classList.contains(k));
+  chosen=draft[k]=(draft[k]||[]).filter(n=>list.some(f=>nameOf(f)===n));
+  thumbs.replaceChildren(...list.map(f=>{
+    const b=document.createElement('button'),i=document.createElement('img');
+    b.type='button';b.dataset.name=nameOf(f);
+    i.loading='lazy';i.src=f.querySelector('img').dataset.src;i.alt=b.dataset.name;b.append(i);
+    b.onclick=()=>{const p=chosen.indexOf(b.dataset.name);p>-1?chosen.splice(p,1):chosen.push(b.dataset.name);say($('pickview'),'');mark();};
+    return b;
+  }));
+  mark();say($('pickview'),'');
+}
+pickcat.onchange=showPicks;
+$('pickopen').onclick=()=>{draft=JSON.parse(JSON.stringify(TOP));upForm.hidden=true;$('pickview').hidden=false;showPicks();panel.scrollTop=0;};
+$('pickback').onclick=view;
+$('pickclear').onclick=()=>{chosen.length=0;mark();say($('pickview'),'Cleared. Press Save to keep this.');toast('Cleared successfully');};
+$('picksave').onclick=async()=>{
+  const next=JSON.parse(JSON.stringify(draft));
+  say($('pickview'),'Saving…');
+  try{await writeState({top:next});}catch(e){say($('pickview'),'Not saved.');failed(e);return;}
+  TOP=next;mixUp();order();apply();
+  toast('Saved successfully');
+  const label=pickcat.selectedOptions[0].textContent;
+  say($('pickview'),chosen.length?'Saved for everyone: '+chosen.length+' photos on top of '+label+'.':'Saved: default order for '+label+'.');
+};
+
+// Delete any photo: it leaves its section and the Archive together
+const delcat=$('delcat'),delthumbs=$('delthumbs'),delgo=$('delgo'),marked=new Set();
+delcat.innerHTML=pickcat.innerHTML;
+const delLabel=()=>{delgo.textContent=marked.size?'Delete ('+marked.size+')':'Delete';delgo.disabled=!marked.size;};
+function showDel(){
+  const k=delcat.value;marked.clear();delLabel();
+  delthumbs.replaceChildren(...figs.filter(f=>k==='all'||f.classList.contains(k)).map(f=>{
+    const b=document.createElement('button'),i=document.createElement('img');
+    b.type='button';i.loading='lazy';i.src=f.querySelector('img').dataset.src;i.alt=nameOf(f);b.append(i);
+    b.setAttribute('aria-pressed',false);
+    b.onclick=()=>{const on=!marked.has(f);on?marked.add(f):marked.delete(f);if(on)b.dataset.n='✓';else delete b.dataset.n;b.setAttribute('aria-pressed',on);delLabel();};
+    return b;
+  }));
+}
+delcat.onchange=showDel;
+$('delopen').onclick=()=>{upForm.hidden=true;$('delview').hidden=false;showDel();panel.scrollTop=0;};
+$('delback').onclick=view;
+delgo.onclick=async()=>{
+  if(!delgo.textContent.startsWith('Tap again')){delgo.textContent='Tap again to delete '+marked.size;return;}
+  delgo.disabled=true;await deletePhotos([...marked]);showDel();
+};
+
+// Upload
+$('file').onchange=()=>{
+  const file=$('file').files[0],p=$('preview');say(upForm,'');
+  if(p.src)URL.revokeObjectURL(p.src);
+  p.hidden=!file;if(file)p.src=URL.createObjectURL(file);else p.removeAttribute('src');
+};
+function shrink(file,max){
+  return new Promise((ok,no)=>{
+    const url=URL.createObjectURL(file),i=new Image();
+    i.onload=()=>{
+      const k=Math.min(1,max/Math.max(i.naturalWidth,i.naturalHeight)),c=document.createElement('canvas');
+      c.width=Math.round(i.naturalWidth*k);c.height=Math.round(i.naturalHeight*k);
+      c.getContext('2d').drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(url);
+      c.toBlob(b=>b?ok({blob:b,w:c.width,h:c.height}):no(),'image/jpeg',.85);
+    };
+    i.onerror=()=>{URL.revokeObjectURL(url);no();};
+    i.src=url;
+  });
+}
+upForm.onsubmit=async e=>{
+  e.preventDefault();
+  const cat=$('cat').value,file=$('file').files[0],btn=upForm.querySelector('.main');
+  if(!logged||!cat||!file)return;
+  btn.disabled=true;say(upForm,'Uploading…');
+  let big,small;
+  try{big=await shrink(file,1600);small=await shrink(file,700);}
+  catch(x){say(upForm,'This file could not be opened. Please choose a JPG or PNG photo.');btn.disabled=false;return;}
+  try{
+    const r=makeRecord(cat,'',small.w,small.h),title=$('ptitle').value.trim();
+    if(title){let name=title,n=2;while(figs.some(f=>nameOf(f)===name))name=title+' '+n++;r.name=name;}
+    r.loc=$('ploc').value.trim()||r.loc;r.story=$('pstory').value.trim()||r.story;
+    await sendFile(r.id+'.jpg',big.blob);await sendFile(r.id+'-s.jpg',small.blob);
+    r.src=publicUrl(r.id+'-s.jpg');r.full=publicUrl(r.id+'.jpg');
+    await writeState({photos:[...((await readState()).photos||[]),r]});
+    addShared(r);refresh();mixUp();order();apply();
+    say(upForm,'Uploaded for everyone: "'+r.name+'"');
+    ['file','ptitle','ploc','pstory'].forEach(k=>$(k).value='');$('preview').hidden=true;
+    toast('Uploaded successfully');
+  }catch(x){
+    if(x.status===401){logout();toast('Please log in again');}
+    else say(upForm,'Upload failed: '+x.message);
+  }
+  btn.disabled=false;
+};
+
+// Build a new HTML file that contains the uploaded photos
+$('save').onclick=()=>{
+  const doc=new DOMParser().parseFromString('<!doctype html>'+SNAP,'text/html'),g=doc.querySelector('.grid');
+  g.dataset.top=JSON.stringify(TOP);
+  g.querySelectorAll('figure:not([data-up])').forEach(f=>{if(gone.includes(f.querySelector('img').alt))f.remove();});
+  g.querySelectorAll('figure[data-up]').forEach(f=>f.remove());
+  g.prepend(...figs.filter(f=>f.dataset.up&&!f.dataset.shared).map(f=>makeFigure(recordOf(f),doc)));
+  const main=document.getElementById('snap').nextElementSibling.textContent,tag='scr'+'ipt';
+  const html='<!doctype html>\n'+doc.documentElement.outerHTML.replace('</body>',()=>'<'+tag+'>'+main+'</'+tag+'>\n</body>');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='nafis-fahim-photography.html';
+  panel.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+  toast('Download started successfully');
+};
+</script>
+</body></html>
